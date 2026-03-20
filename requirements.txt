@@ -1,0 +1,8 @@
+kafka-python
+faker
+pyspark
+pymongo
+pandas
+matplotlib
+statsmodels
+notebook
